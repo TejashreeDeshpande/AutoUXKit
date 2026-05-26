@@ -18,4 +18,4 @@ AutoUXKit is an Android project designed for automotive user interfaces. It prov
 
 1. Open the project in Android Studio.
 2. Sync the project with Gradle files.
-3. Run the `:app` module on an emulator or physical device.
+3. Run the `:app` module on an automotive emulator for better results.
