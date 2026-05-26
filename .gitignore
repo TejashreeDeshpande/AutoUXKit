@@ -1,0 +1,35 @@
+# Build artifacts
+/build/
+*/build/
+.gradle/
+.kotlin/
+bin/
+gen/
+out/
+
+# IDE - Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+capture/
+memory.stackdump
+
+# Local configuration
+local.properties
+.DS_Store
+
+# Signing files
+*.jks
+*.keystore
+*.p12
+
+# OS generated
+Thumbs.db
+
+# Log files
+*.log
+
+# NDK
+.externalNativeBuild
+.cxx

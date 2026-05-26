@@ -1,0 +1,18 @@
+{
+  "color": {
+    "primary": "#38BDF8",
+    "secondary": "#A78BFA",
+    "background": "#070B12",
+    "surface": "#111827",
+    "textPrimary": "#F8FAFC"
+  },
+  "radius": {
+    "card": 28,
+    "tile": 24
+  },
+  "spacing": {
+    "screen": 24,
+    "medium": 16,
+    "large": 24
+  }
+}
